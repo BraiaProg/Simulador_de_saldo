@@ -1,0 +1,62 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.imagemBanco {
+    max-width: 100px;
+    height: auto;
+}
+
+.cabecalho {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10%;
+}
+
+.cabecalho h2 {
+    position: relative;
+    right: 30%;
+}
+
+.cabecalho img {
+    margin-right: 30px;
+}
+
+.listaCabecalho {
+    display: flex;
+    list-style-type: none;
+    padding: 0;            
+    margin: 0;  
+    gap: 50px;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+caption {
+    font-weight: bold;
+    margin: 10px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th,
+td {
+    border: 1px solid #000;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #eeeeee;
+}
+

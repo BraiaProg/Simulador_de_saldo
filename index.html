@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de gasto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="cabecalho">
+        <h2>Olá Brayan!</h2>
+        <img class="imagemBanco" src="img/bank-circle-icon-3-by-Vexels.png" alt="Logo banco">
+            <ul class="listaCabecalho">
+                <li>Para você</li>
+                <li>Para empresas</li>
+                <li>Ajuda</li>
+            </ul>
+            </div>
+            <hr class="linhaHorizontal">
+    </header>
+    <main>
+        <form id="formGasto">
+            <label for="descricao">Descrição:</label>
+            <input type="text" placeholder="Digite a descrição do gasto" id="descricao">
+
+            <label for="data">Data:</label>
+            <input type="date"  id="data">
+
+            <label for="valor">Valor:</label>
+            <input type="number" placeholder="Digite o valor do gasto" id="valor" step="0.01">
+
+            <label for="categoria">Categoria:</label>
+            <select id="categoria">
+                <option value="">Escolha uma categoria</option>
+                <option value="alimentacao">Alimentação</option>
+                <option value="transporte">Transporte</option>
+                <option value="lazer">Lazer</option>
+            </select>
+
+            <button type="submit">Adicionar gasto</button>
+        </form>
+        <table class="principal">
+            <caption>Meus gastos</caption>
+            
+            <thead>
+                <tr>
+                    <th>Descrição</th>
+                    <th>Categoria</th>
+                    <th>Valor</th>
+                </tr>
+                
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Almoço</td>
+                    <td>Alimentação</td>
+                    <td>R$ 25,00</td>
+                </tr>
+
+                <tr>
+                    <td>Ônibus</td>
+                    <td>Transporte</td>
+                    <td>R$ 5,00</td>
+                </tr>
+            </tbody>
+
+            <tfoot>
+                <tr>
+                    <td colspan="2">Total</td>
+                    <td>R$ 30,00</td>
+                </tr>
+            </tfoot>
+        </table>
+    </main>
+    <footer>
+
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
